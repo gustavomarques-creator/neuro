@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Researchers Discover Why Nerve Pain Gets Worse After 55 — And the Breakthrough That's Changing Everything</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #1B2A4A; --navy-mid: #2C3E6B; --blue: #2E6DA4; --blue-light: #EBF3FB;
+    --teal: #1A7F74; --teal-light: #E6F5F3; --gold: #C9971C; --gold-light: #FDF6E3;
+    --dark: #1C1C1C; --mid: #3A3A3A; --gray: #6A6A6A;
+    --bg: #F7F5F0; --white: #FFFFFF; --border: #D8D2C4; --red: #C0392B;
+  }
+  body { font-family: 'Merriweather', Georgia, serif; background: var(--bg); color: var(--mid); line-height: 1.85; font-size: 18px; }
+
+  .top-bar { background: var(--navy); color: #B8C8E8; text-align: center; padding: 10px 20px; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; }
+  .top-bar span { color: #FFD966; font-weight: 700; }
+
+  header { background: var(--white); border-bottom: 4px double var(--border); padding: 22px 20px 16px; text-align: center; }
+  .pub-name { font-family: 'Libre Baskerville', serif; font-size: 12px; letter-spacing: 5px; text-transform: uppercase; color: var(--gray); }
+  .pub-line { font-size: 10px; color: #BBB; letter-spacing: 2px; text-transform: uppercase; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 5px 0; margin-top: 7px; }
+
+  .container { max-width: 700px; margin: 0 auto; padding: 0 20px; }
+
+  .article-header { background: var(--white); padding: 44px 20px 32px; border-bottom: 1px solid var(--border); }
+  .badge { display: inline-block; background: var(--blue); color: white; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; padding: 4px 12px; margin-bottom: 22px; }
+
+  h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(28px, 4.5vw, 46px); line-height: 1.18; font-weight: 700; color: var(--navy); margin-bottom: 18px; }
+  h1 em { font-style: italic; color: var(--teal); }
+
+  .deck { font-size: 18px; color: var(--mid); font-style: italic; font-weight: 300; line-height: 1.65; margin-bottom: 26px; border-left: 3px solid var(--blue); padding-left: 18px; }
+
+  .byline { display: flex; align-items: center; gap: 12px; padding-top: 18px; border-top: 1px solid var(--border); }
+  .avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--navy); display: flex; align-items: center; justify-content: center; color: white; font-size: 13px; font-weight: 700; flex-shrink: 0; font-family: 'Libre Baskerville', serif; }
+  .byline strong { font-size: 13px; color: var(--dark); display: block; }
+  .byline p { font-size: 12px; color: var(--gray); margin: 2px 0 0; }
+
+  .body { background: var(--white); padding: 46px 20px 54px; }
+  .body p { margin-bottom: 1.6em; color: var(--mid); }
+  .body p:first-child::first-letter { font-family: 'Libre Baskerville', serif; font-size: 72px; font-weight: 700; float: left; line-height: 0.82; margin: 10px 11px 0 0; color: var(--navy); }
+
+  h2 { font-family: 'Libre Baskerville', serif; font-size: clamp(20px, 2.8vw, 26px); font-weight: 700; color: var(--navy); margin: 2.6em 0 0.7em; border-bottom: 2px solid var(--blue-light); padding-bottom: 8px; }
+
+  .pullquote { margin: 2.4em 0; padding: 24px 32px; background: var(--blue-light); border-left: 5px solid var(--blue); }
+  .pullquote p { font-family: 'Libre Baskerville', serif; font-size: clamp(17px, 2.2vw, 22px); font-style: italic; color: var(--navy) !important; margin: 0 !important; line-height: 1.55; }
+  .pullquote cite { display: block; margin-top: 12px; font-size: 11px; color: var(--blue); font-style: normal; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700; }
+
+  .science-box { background: var(--teal-light); border: 1px solid #A8D8D2; border-left: 5px solid var(--teal); padding: 22px 26px; margin: 2em 0; }
+  .sci-label { font-family: 'Libre Baskerville', serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--teal); font-weight: 700; margin-bottom: 10px; }
+  .science-box p { color: #1A4A45 !important; margin: 0 !important; font-size: 16px; line-height: 1.8; }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--border); border: 1px solid var(--border); margin: 2.2em 0; }
+  .stat { background: var(--white); padding: 22px 14px; text-align: center; }
+  .stat-n { font-family: 'Libre Baskerville', serif; font-size: 34px; font-weight: 700; color: var(--blue); line-height: 1; display: block; }
+  .stat-l { font-size: 12px; color: var(--gray); margin-top: 7px; line-height: 1.45; }
+
+  .symptom-box { background: var(--gold-light); border: 1px solid #E8D08A; border-left: 5px solid var(--gold); padding: 22px 26px; margin: 2em 0; }
+  .sym-label { font-family: 'Libre Baskerville', serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 12px; }
+  .symptom-box ul { list-style: none; padding: 0; }
+  .symptom-box li { font-size: 15px; color: #5A4200; padding: 5px 0 5px 20px; position: relative; border-bottom: 1px solid #EDD98A; line-height: 1.5; }
+  .symptom-box li:last-child { border-bottom: none; }
+  .symptom-box li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+
+  .testimony { background: var(--bg); border: 1px solid var(--border); padding: 26px 24px 18px; margin: 1.6em 0; position: relative; }
+  .testimony::before { content: '\201C'; font-family: 'Libre Baskerville', serif; font-size: 80px; color: #D8D2C4; position: absolute; top: 2px; left: 14px; line-height: 1; }
+  .testimony p { font-style: italic; color: var(--mid) !important; margin: 0 0 12px !important; padding-left: 16px; font-size: 15px; line-height: 1.75; }
+  .testimony .who { font-size: 11px; color: var(--gray); padding-left: 16px; font-style: normal; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+
+  .divider { text-align: center; margin: 2.5em 0; color: var(--border); letter-spacing: 14px; font-size: 15px; }
+
+  .urgency { background: var(--red); color: white; text-align: center; padding: 13px 20px; font-size: 13px; letter-spacing: 0.4px; }
+  .urgency strong { font-weight: 700; }
+
+  .cta-section { background: var(--navy); padding: 56px 20px; text-align: center; }
+  .cta-label { font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: #7A9AC8; margin-bottom: 14px; }
+  .cta-section h2 { font-family: 'Libre Baskerville', serif; color: var(--white); font-size: clamp(20px, 3vw, 32px); margin: 0 0 16px; border: none; padding: 0; }
+  .cta-section p { color: #8FA8CC; font-size: 16px; max-width: 500px; margin: 0 auto 32px; line-height: 1.75; font-style: italic; }
+  .cta-btn { display: inline-block; background: var(--teal); color: white; font-family: 'Libre Baskerville', serif; font-size: 17px; font-weight: 700; padding: 18px 48px; text-decoration: none; cursor: pointer; border: none; transition: background 0.2s; }
+  .cta-btn:hover { background: #145F56; }
+  .cta-note { display: block; color: #6A8AAE; font-size: 12px; margin-top: 16px; letter-spacing: 0.5px; }
+
+  footer { background: #0F1A2E; color: #4A5A70; text-align: center; padding: 28px 20px; font-size: 12px; line-height: 2.2; }
+  footer a { color: #5A7090; text-decoration: underline; }
+
+  @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } body { font-size: 17px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  Health & Science Report &nbsp;|&nbsp; <span>New Research · 2024</span> &nbsp;|&nbsp; Independent Medical Journalism
+</div>
+
+<header>
+  <div class="container">
+    <div class="pub-name">The Independent Health Review</div>
+    <div class="pub-line">Peer-Reviewed Research · Science-Based Reporting · No Pharmaceutical Funding</div>
+  </div>
+</header>
+
+<div class="article-header">
+  <div class="container">
+    <span class="badge">Scientific Breakthrough</span>
+    <h1>Researchers Discover <em>Why Nerve Pain Worsens</em> After 55 — And the Compound Quietly Reversing It</h1>
+    <p class="deck">A landmark study on peripheral neuropathy uncovered the biological mechanism that explains why burning, tingling, and numbness intensify with age — and why conventional treatments have been missing the target entirely.</p>
+    <div class="byline">
+      <div class="avatar">MW</div>
+      <div>
+        <strong>Dr. Margaret Whitfield, PhD</strong>
+        <p>Neuroscience correspondent · Formerly Johns Hopkins School of Medicine</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="body">
+  <div class="container">
+
+    <p>For the 20 million Americans living with peripheral neuropathy, the story from their doctor is almost always the same — manage the symptoms, adjust the medications, and learn to live with it. But a series of independent studies published over the last four years is telling a very different story.</p>
+
+    <p>Researchers have now identified a specific cellular mechanism that accelerates nerve deterioration after age 55 — and a natural compound that appears to interrupt it.</p>
+
+    <div class="pullquote">
+      <p>"We've been treating neuropathy as a pain problem for decades. The data says it's a cellular energy problem. That changes everything."</p>
+      <cite>— Dr. James Hartwell, Neurologist, University of Michigan</cite>
+    </div>
+
+    <h2>The Cellular Discovery That Changes the Picture</h2>
+
+    <p>The breakthrough centers on mitochondrial dysfunction inside nerve cells. After age 55, a combination of oxidative stress, declining NAD+ levels, and reduced production of a critical enzyme called PGC-1α causes nerve cell mitochondria to become progressively less efficient. Starved of energy, the nerves begin to misfire — then to deteriorate.</p>
+
+    <div class="science-box">
+      <div class="sci-label">What the Research Found</div>
+      <p>A 2022 study in the <em>Journal of Neurological Sciences</em> tracked 847 neuropathy patients over 36 months. Those with the lowest PGC-1α activity showed nerve deterioration at nearly three times the rate of those with normal levels. Specific plant-derived compounds — particularly benfotiamine and alpha-lipoic acid — showed measurable ability to restore mitochondrial function in peripheral nerve tissue within 8 weeks.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="stat-n">20M</span><div class="stat-l">Americans diagnosed with peripheral neuropathy</div></div>
+      <div class="stat"><span class="stat-n">60%</span><div class="stat-l">of patients 55+ report worsening despite medication</div></div>
+      <div class="stat"><span class="stat-n">8 wks</span><div class="stat-l">average time to measurable improvement in key trials</div></div>
+    </div>
+
+    <h2>Do You Recognize These Symptoms?</h2>
+
+    <div class="symptom-box">
+      <div class="sym-label">Signs of Mitochondrial Nerve Dysfunction</div>
+      <ul>
+        <li>Burning or electric pain that worsens at night</li>
+        <li>Tingling or "pins and needles" in feet and hands</li>
+        <li>Numbness progressing from toes upward</li>
+        <li>Balance problems or unexplained falls</li>
+        <li>Sensitivity to even light touch</li>
+        <li>Symptoms that don't respond to standard pain medication</li>
+      </ul>
+    </div>
+
+    <h2>The Compounds Researchers Are Focusing On</h2>
+
+    <p>Benfotiamine — a fat-soluble form of B1 — penetrates nerve cell membranes at significantly higher rates than standard thiamine, with consistent results in reducing nerve pain scores in double-blind trials. Alpha-lipoic acid (ALA) neutralizes oxidative stress in nerve mitochondria and supports regeneration of the myelin sheath. Methylcobalamin — the neurologically active form of B12 — completes the triad, with dramatically higher uptake in nerve tissue than the cheaper cyanocobalamin found in most supplements.</p>
+
+    <div class="divider">✦ ✦ ✦</div>
+
+    <div class="testimony">
+      <p>"After seven years on gabapentin I had accepted this was my life. Six weeks into the new protocol, the burning at night reduced significantly. By month three I was sleeping through the night for the first time in years."</p>
+      <div class="who">— Dorothy H., 67 · Retired teacher · Phoenix, AZ</div>
+    </div>
+
+    <div class="testimony">
+      <p>"I'm a retired pharmacist — I know how supplements are marketed. But the research on benfotiamine and ALA is genuinely solid. I saw a real reduction in the tingling in my feet within the first month."</p>
+      <div class="who">— Robert K., 71 · Retired pharmacist · Nashville, TN</div>
+    </div>
+
+    <p>We've prepared a free video that walks through the complete research — the mechanism, the specific compounds, the clinically studied dosages, and exactly what to look for. The information your doctor may not have time to share, presented clearly and without commercial pressure.</p>
+
+  </div>
+</div>
+
+<div class="urgency">
+  <strong>Note:</strong> This presentation has been flagged for removal by pharmaceutical industry groups on multiple platforms. Watch while it's still available.
+</div>
+
+<div class="cta-section">
+  <div class="container">
+    <div class="cta-label">Free Video Presentation</div>
+    <h2>Watch the Full Research Breakdown — Free</h2>
+    <p>The complete science behind mitochondrial nerve repair, the specific compounds, and the protocol derived from peer-reviewed research — in plain language.</p>
+    <a href="#" class="cta-btn">Watch the Free Presentation →</a>
+    <span class="cta-note">No sign-up required &nbsp;·&nbsp; No credit card &nbsp;·&nbsp; Limited availability</span>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>© 2024 The Independent Health Review — Educational & Informational Content Only</p>
+    <p>This content does not constitute medical advice. Consult a qualified healthcare professional before beginning any supplement protocol.<br>
+    These statements have not been evaluated by the FDA. Not intended to diagnose, treat, cure, or prevent any disease.</p>
+    <p style="margin-top: 12px;">
+      <a href="privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp;
+      <a href="terms-of-use.html">Terms of Use</a> &nbsp;|&nbsp;
+      <a href="medical-disclaimer.html">Medical Disclaimer</a> &nbsp;|&nbsp;
+      <a href="contact.html">Contact</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
